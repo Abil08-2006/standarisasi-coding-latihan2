@@ -53,7 +53,7 @@ describe('ShoppingCart', () => {
   test('should combine quantities when adding the same item', () => {
     // Arrange
     cart.addItem({ name: 'Buku', price: 10000 });
-    
+
     // Act
     cart.addItem({ name: 'Buku', price: 10000, quantity: 2 });
 
