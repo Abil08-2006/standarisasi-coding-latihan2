@@ -1,0 +1,16 @@
+{
+  "name": "standarisasi-coding",
+  "version": "1.0.0",
+  "description": "Latihan 2 - Pipeline CI",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint src tests",
+    "format:check": "prettier --check src tests",
+    "coverage:check": "jest --coverage --coverageThreshold='{\"global\":{\"statements\":100,\"branches\":100,\"functions\":100,\"lines\":100}}'"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.3"
+  }
+}
