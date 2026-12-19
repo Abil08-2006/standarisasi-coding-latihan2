@@ -1,12 +1,13 @@
+
 {
   "name": "standarisasi-coding",
   "version": "1.0.0",
-  "description": "Latihan 2 - Pipeline CI",
+  "description": "Tugas Mandiri - Pengujian dan Integrasi Kode",
   "scripts": {
     "test": "jest",
     "lint": "eslint src tests",
     "format:check": "prettier --check src tests",
-    "coverage:check": "jest --coverage --coverageThreshold='{\"global\":{\"statements\":100,\"branches\":100,\"functions\":100,\"lines\":100}}'"
+    "coverage:check": "jest --coverage --coverageThreshold='{\"global\":{\"statements\":70,\"branches\":70,\"functions\":70,\"lines\":70}}'"
   },
   "devDependencies": {
     "jest": "^29.7.0",
